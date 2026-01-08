@@ -1,0 +1,91 @@
+body {
+    background: #fff;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+nav {
+    margin: 20px auto;
+    text-align: left;
+    width: 700px;
+}
+
+nav a {
+    color: #1565d8;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+nav a.active {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.home-page {
+    background: linear-gradient(120deg, #dbeafe 0%, #e0e7ff 100%);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #3b82f633;
+}
+.home-page h1 {
+    color: #0a57a2;
+}
+
+.syntax-page {
+    background: linear-gradient(90deg, #d1fae5 0%, #a7f3d0 100%);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #6ee7b720;
+}
+.syntax-page h1 {
+    color: #0d7660;
+}
+.syntax-page ul {
+    padding-left: 1.6em;
+    font-size: 1.08em;
+}
+.syntax-page li {
+    margin-bottom: 6px;
+}
+.syntax-page p {
+    color: #166534;
+    font-weight: 500;
+}
+
+.students-page {
+    background: linear-gradient(90deg, #f3e8ff 0%, #ede9fe 100%);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #a78bfa28;
+}
+.students-page h1 {
+    color: #701a75;
+}
+.students-page ul {
+    padding-left: 1.5em;
+}
+.students-page li {
+    margin-bottom: 7px;
+}
+.students-page a {
+    color: #8b5cf6;
+    font-weight: 600;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    padding: 40px;
+    text-align: left;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0;
+}
+footer {
+    text-align: center;
+    color: #666;
+    margin: 30px 0 0 0;
+    font-size: 15px;
+}
